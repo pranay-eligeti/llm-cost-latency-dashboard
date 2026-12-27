@@ -36,13 +36,14 @@ def load_events(path):
             if not isinstance(row, dict) or not isinstance(row.get("provider"), str):
                 raise ValueError()
             rows.append(row)
-        except (ValueError, TypeError):
+        except (ValueError, TypeError, RecursionError):  # recursion: absurdly deep JSON
             invalid += 1
     return rows, invalid
 
 
 def numeric(value):
-    return type(value) in (int, float) and math.isfinite(value) and value >= 0
+    # The ceiling rejects inf and absurd values that would overflow sums; NaN fails both tests.
+    return type(value) in (int, float) and 0 <= value <= 1e15
 
 
 def normalize(row):

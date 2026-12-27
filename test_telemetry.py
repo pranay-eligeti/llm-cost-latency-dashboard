@@ -68,6 +68,16 @@ class NormalizeTests(unittest.TestCase):
             self.assertIsNone(out[field], field)
         self.assertEqual(out["status"], "error")
 
+    def test_hostile_lines_do_not_crash_the_report(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "events.jsonl"
+            path.write_text("[" * 100_000 + "\n" + '{"provider":"x","latency_ms":1' + "0" * 400
+                            + ',"input_tokens":1e308}\n', encoding="utf-8")
+            rows, invalid, _ = dashboard.load_sources([path])
+        self.assertEqual((len(rows), invalid), (1, 1))
+        self.assertEqual((rows[0]["latency_ms"], rows[0]["input_tokens"]), (None, None))
+        json.dumps(dashboard.report(rows), allow_nan=False)
+
 
 class SourceTests(unittest.TestCase):
     def test_globs_duplicates_and_read_only(self):

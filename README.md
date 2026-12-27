@@ -86,7 +86,7 @@ and `python smoke.py`, which runs the Streamlit script headlessly (`results/app_
 python -m unittest -v
 ```
 
-13 tests: aggregation, normalisation of bad or older records, source handling, HTML escaping and
+14 tests: aggregation, normalisation of bad or older records, source handling, HTML escaping and
 headless runs of the Streamlit app including filters. They use fixture rows and need no model.
 
 ## Design choices and trade-offs
