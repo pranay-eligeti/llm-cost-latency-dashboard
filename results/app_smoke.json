@@ -1,0 +1,22 @@
+{
+  "command": "python smoke.py",
+  "source": "sample_events.jsonl",
+  "exceptions": [],
+  "tiles": {
+    "Requests": "7",
+    "Request success": "100.0%",
+    "Attempts": "9",
+    "Provider errors": "2",
+    "Failover requests": "2",
+    "Average latency": "6,371 ms",
+    "P50 latency": "5,234 ms",
+    "P95 latency": "10,969 ms",
+    "Input tokens": "224",
+    "Output tokens": "152",
+    "Billed cost (provider reported)": "$0.000000",
+    "Estimated cost (configured prices)": "$0.000042",
+    "Attempts without cost data": "2"
+  },
+  "charts": 3,
+  "tables": 4
+}

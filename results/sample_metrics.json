@@ -1,0 +1,183 @@
+{
+  "total": {
+    "requests": 7,
+    "successful_requests": 7,
+    "request_success_rate": 1.0,
+    "attempts": 9,
+    "ok": 7,
+    "errors": 2,
+    "attempt_success_rate": 0.7777777777777778,
+    "failover_requests": 2,
+    "failover_recovered": 2,
+    "avg_ms": 5180.666666666667,
+    "p50_ms": 3688.0,
+    "p95_ms": 10969.0,
+    "ok_avg_ms": 6370.714285714285,
+    "ok_p50_ms": 5234.0,
+    "ok_p95_ms": 10969.0,
+    "input_tokens": 224,
+    "output_tokens": 152,
+    "known_tokens": 376,
+    "token_basis": {
+      "measured": 7,
+      "unavailable": 2
+    },
+    "reported_cost_usd": 0,
+    "configured_price_cost_usd": 4.159999999999999e-05,
+    "known_cost_usd": 4.159999999999999e-05,
+    "unknown_cost_attempts": 2
+  },
+  "providers": {
+    "hf-smollm2": {
+      "requests": 5,
+      "successful_requests": 5,
+      "request_success_rate": 1.0,
+      "attempts": 5,
+      "ok": 5,
+      "errors": 0,
+      "attempt_success_rate": 1.0,
+      "failover_requests": 2,
+      "failover_recovered": 2,
+      "avg_ms": 6569.0,
+      "p50_ms": 5234.0,
+      "p95_ms": 10969.0,
+      "ok_avg_ms": 6569.0,
+      "ok_p50_ms": 5234.0,
+      "ok_p95_ms": 10969.0,
+      "input_tokens": 180,
+      "output_tokens": 85,
+      "known_tokens": 265,
+      "token_basis": {
+        "measured": 5
+      },
+      "reported_cost_usd": 0,
+      "configured_price_cost_usd": 1.0399999999999999e-05,
+      "known_cost_usd": 1.0399999999999999e-05,
+      "unknown_cost_attempts": 0
+    },
+    "ollama-qwen3": {
+      "requests": 3,
+      "successful_requests": 2,
+      "request_success_rate": 0.6666666666666666,
+      "attempts": 4,
+      "ok": 2,
+      "errors": 2,
+      "attempt_success_rate": 0.5,
+      "failover_requests": 0,
+      "failover_recovered": 0,
+      "avg_ms": 3445.25,
+      "p50_ms": 1016.0,
+      "p95_ms": 9343.0,
+      "ok_avg_ms": 5875.0,
+      "ok_p50_ms": 2407.0,
+      "ok_p95_ms": 9343.0,
+      "input_tokens": 44,
+      "output_tokens": 67,
+      "known_tokens": 111,
+      "token_basis": {
+        "measured": 2,
+        "unavailable": 2
+      },
+      "reported_cost_usd": 0,
+      "configured_price_cost_usd": 3.12e-05,
+      "known_cost_usd": 3.12e-05,
+      "unknown_cost_attempts": 2
+    }
+  },
+  "models": {
+    "SmolLM2-360M-Instruct": {
+      "requests": 5,
+      "successful_requests": 5,
+      "request_success_rate": 1.0,
+      "attempts": 5,
+      "ok": 5,
+      "errors": 0,
+      "attempt_success_rate": 1.0,
+      "failover_requests": 2,
+      "failover_recovered": 2,
+      "avg_ms": 6569.0,
+      "p50_ms": 5234.0,
+      "p95_ms": 10969.0,
+      "ok_avg_ms": 6569.0,
+      "ok_p50_ms": 5234.0,
+      "ok_p95_ms": 10969.0,
+      "input_tokens": 180,
+      "output_tokens": 85,
+      "known_tokens": 265,
+      "token_basis": {
+        "measured": 5
+      },
+      "reported_cost_usd": 0,
+      "configured_price_cost_usd": 1.0399999999999999e-05,
+      "known_cost_usd": 1.0399999999999999e-05,
+      "unknown_cost_attempts": 0
+    },
+    "qwen3:4b": {
+      "requests": 3,
+      "successful_requests": 2,
+      "request_success_rate": 0.6666666666666666,
+      "attempts": 4,
+      "ok": 2,
+      "errors": 2,
+      "attempt_success_rate": 0.5,
+      "failover_requests": 0,
+      "failover_recovered": 0,
+      "avg_ms": 3445.25,
+      "p50_ms": 1016.0,
+      "p95_ms": 9343.0,
+      "ok_avg_ms": 5875.0,
+      "ok_p50_ms": 2407.0,
+      "ok_p95_ms": 9343.0,
+      "input_tokens": 44,
+      "output_tokens": 67,
+      "known_tokens": 111,
+      "token_basis": {
+        "measured": 2,
+        "unavailable": 2
+      },
+      "reported_cost_usd": 0,
+      "configured_price_cost_usd": 3.12e-05,
+      "known_cost_usd": 3.12e-05,
+      "unknown_cost_attempts": 2
+    }
+  },
+  "projects": {
+    "01-llm-gateway": {
+      "requests": 7,
+      "successful_requests": 7,
+      "request_success_rate": 1.0,
+      "attempts": 9,
+      "ok": 7,
+      "errors": 2,
+      "attempt_success_rate": 0.7777777777777778,
+      "failover_requests": 2,
+      "failover_recovered": 2,
+      "avg_ms": 5180.666666666667,
+      "p50_ms": 3688.0,
+      "p95_ms": 10969.0,
+      "ok_avg_ms": 6370.714285714285,
+      "ok_p50_ms": 5234.0,
+      "ok_p95_ms": 10969.0,
+      "input_tokens": 224,
+      "output_tokens": 152,
+      "known_tokens": 376,
+      "token_basis": {
+        "measured": 7,
+        "unavailable": 2
+      },
+      "reported_cost_usd": 0,
+      "configured_price_cost_usd": 4.159999999999999e-05,
+      "known_cost_usd": 4.159999999999999e-05,
+      "unknown_cost_attempts": 2
+    }
+  },
+  "errors": [
+    {
+      "provider": "ollama-qwen3",
+      "error_type": "connection_error",
+      "attempts": 2
+    }
+  ],
+  "invalid": 0,
+  "duplicates": 0
+}
